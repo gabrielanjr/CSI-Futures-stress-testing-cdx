@@ -1,0 +1,164 @@
+{
+  "fx_usdcny": 6.7,
+  "valuation_date": "2026-12-04",
+  "indices": {
+    "IH": {
+      "spot": 4000,
+      "multiplier": 300,
+      "borrow": 0.02
+    },
+    "IF": {
+      "spot": 4000,
+      "multiplier": 300,
+      "borrow": 0.02
+    },
+    "IC": {
+      "spot": 6000,
+      "multiplier": 200,
+      "borrow": 0.025
+    },
+    "IM": {
+      "spot": 6000,
+      "multiplier": 200,
+      "borrow": 0.03
+    }
+  },
+  "contracts": {
+    "IH": {
+      "M1": {
+        "code": "IH2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "M2": {
+        "code": "IH2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q1": {
+        "code": "IH2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q2": {
+        "code": "IH2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      }
+    },
+    "IF": {
+      "M1": {
+        "code": "IF2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "M2": {
+        "code": "IF2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q1": {
+        "code": "IF2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q2": {
+        "code": "IF2601",
+        "expiry": "2027-01-15",
+        "price": 3993.4246575342468,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      }
+    },
+    "IC": {
+      "M1": {
+        "code": "IC2601",
+        "expiry": "2027-01-15",
+        "price": 5987.671232876713,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "M2": {
+        "code": "IC2601",
+        "expiry": "2027-01-15",
+        "price": 5987.671232876713,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q1": {
+        "code": "IC2601",
+        "expiry": "2027-01-15",
+        "price": 5987.671232876713,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q2": {
+        "code": "IC2601",
+        "expiry": "2027-01-15",
+        "price": 5987.671232876713,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      }
+    },
+    "IM": {
+      "M1": {
+        "code": "IM2601",
+        "expiry": "2027-01-15",
+        "price": 5985.205479452055,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "M2": {
+        "code": "IM2601",
+        "expiry": "2027-01-15",
+        "price": 5985.205479452055,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q1": {
+        "code": "IM2601",
+        "expiry": "2027-01-15",
+        "price": 5985.205479452055,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      },
+      "Q2": {
+        "code": "IM2601",
+        "expiry": "2027-01-15",
+        "price": 5985.205479452055,
+        "timestamp": "2026-12-04 close",
+        "price_type": "SYNTHETIC",
+        "source": "synthetic example"
+      }
+    }
+  }
+}
