@@ -1,0 +1,49 @@
+{
+  "templates": {
+    "IF_butterfly": {
+      "legs": [
+        [
+          "IF",
+          "M1",
+          -1
+        ],
+        [
+          "IF",
+          "M2",
+          2
+        ],
+        [
+          "IF",
+          "Q1",
+          -1
+        ]
+      ],
+      "unit": "contract_package"
+    },
+    "IF_calendar": {
+      "legs": [
+        [
+          "IF",
+          "M1",
+          1
+        ],
+        [
+          "IF",
+          "M2",
+          -1
+        ]
+      ],
+      "unit": "contract_package"
+    },
+    "IF_long": {
+      "legs": [
+        [
+          "IF",
+          "M1",
+          1
+        ]
+      ],
+      "unit": "contract_package"
+    }
+  }
+}
