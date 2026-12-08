@@ -25,13 +25,17 @@ python -m unittest discover -s ashare_stress -t .
 
 The run writes `run_manifest.json` with SHA-256 input summaries and `scenarios.csv`. Outputs include CNY and USD P&L; FX is applied once. `core-count` verifies the intended 13,431 scenario universe. The CLI caps evaluation to `--max-scenarios` (default 5,000) for bounded runtime, so its printed run count is distinct from the full configured universe. Increase the cap to run more.
 
+## HTML calculator
+
+Open `index.html` in Edge or Chrome. The page has editable position rows, per-leg relative Spot shocks, absolute basis point shocks (including parallel, curve, butterfly, roll and local-tenor presets), actual DTE calculation, equivalent Borrow bp, Borrow exposure BPV, USD/CNY stress P&L and CSV download. It runs entirely in the browser with no server. Its starter quotes are synthetic; replace them with a consistent market snapshot.
+
 ## Absolute basis shock and borrow conversion
 
 Spot shocks remain relative returns in percent (for example `-10` means -10%). The `absolute_basis_shocks` block defines an absolute change in futures-minus-spot basis, in index points (for example +40 means F-S widens by 40 points). It is independent of the spot percentage shock and is designed to combine with spot profiles. Positive basis widening maps to a negative borrow move.
 
 For each contract, with DTE in calendar days and `tau=DTE/365`: `delta_borrow_bp = -delta_basis_points / (spot * tau) * 10000`. The USD exposure proxy is `borrow_exposure_usd_per_bp = -MV_USD * DTE / 365 / 10000`; `borrow_pnl_usd = exposure * delta_borrow_bp`. `MV_USD` uses futures reference price × multiplier × signed lots / USDCNY. Under this convention, long futures benefit from basis widening; short futures lose. The proxy is first order and assumes fixed FX. Direct futures point shocks and basis shocks can describe the same futures repricing, so do not add both for the same movement.
 
-Patterns in `scenarios.json` include parallel levels, front/back shocks, steepener/flattener, butterflies, roll crowding, and localized tenor shocks. The new pricing helpers and configuration are in place; the CLI core runner still uses the legacy annualized-basis loop and does not yet execute this new suite.
+Patterns in `scenarios.json` include parallel levels, front/back shocks, steepener/flattener, butterflies, roll crowding, and localized tenor shocks. The standalone HTML calculator executes the absolute-basis suite. The CLI core runner still uses the legacy annualized-basis loop and does not yet execute this new suite.
 
 ## Model and limits
 
