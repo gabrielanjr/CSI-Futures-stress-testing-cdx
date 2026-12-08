@@ -313,6 +313,37 @@
     40,
     40
   ],
+  "absolute_basis_shocks": {
+    "unit": "index_points_change_in_F_minus_S",
+    "direction": "positive widens futures premium / narrows discount; negative narrows premium / widens discount",
+    "patterns": {
+      "parallel_10": [10, 10, 10, 10],
+      "parallel_25": [25, 25, 25, 25],
+      "parallel_50": [50, 50, 50, 50],
+      "parallel_100": [100, 100, 100, 100],
+      "front_widen": [40, 20, 0, 0],
+      "front_narrow": [-40, -20, 0, 0],
+      "back_widen": [0, 0, 20, 40],
+      "back_narrow": [0, 0, -20, -40],
+      "steepen": [-30, -10, 10, 30],
+      "flatten": [30, 10, -10, -30],
+      "positive_butterfly": [-20, 20, 20, -20],
+      "negative_butterfly": [20, -20, -20, 20],
+      "near_roll_crowding": [50, -50, 0, 0],
+      "far_roll_crowding": [0, 0, 50, -50],
+      "localized_M1_up": [40, 0, 0, 0],
+      "localized_M1_down": [-40, 0, 0, 0],
+      "localized_M2_up": [0, 40, 0, 0],
+      "localized_M2_down": [0, -40, 0, 0],
+      "localized_Q1_up": [0, 0, 40, 0],
+      "localized_Q1_down": [0, 0, -40, 0],
+      "localized_Q2_up": [0, 0, 0, 40],
+      "localized_Q2_down": [0, 0, 0, -40]
+    },
+    "combine_with_spot_profiles": true,
+    "spot_unit": "percent_return",
+    "borrow_conversion": "delta_borrow_bp = -basis_points / (spot * days_to_maturity / 365) * 10000"
+  },
   "joint": {
     "funding_crisis": {
       "spot_pct": [
@@ -358,3 +389,4 @@
     }
   }
 }
+
